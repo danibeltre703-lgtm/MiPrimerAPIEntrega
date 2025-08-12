@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiPrimerAPI", "MiPrimerAPI.csproj", "{1C0FAA98-0B28-425E-A55A-E64A8CAA0FC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C0FAA98-0B28-425E-A55A-E64A8CAA0FC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C0FAA98-0B28-425E-A55A-E64A8CAA0FC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C0FAA98-0B28-425E-A55A-E64A8CAA0FC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C0FAA98-0B28-425E-A55A-E64A8CAA0FC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CCF26071-EBFF-492F-9685-B1F87F03C224}
+	EndGlobalSection
+EndGlobal
